@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.xn--vpn-9i9dw30c.com/sitemap.xml
